@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+  <title>Simple CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <h1>CGPA Calculator</h1>
+    <p>Enter the credits and grade points for each course. CGPA = total (credits × grade points) ÷ total credits.</p>
+
+    <div id="courses">
+      <div class="course">
+        <input type="number" class="credits" min="0.01" step="any" placeholder="Course credits">
+        <input type="number" class="grade" min="0" step="any" placeholder="Grade points">
+      </div>
+    </div>
+
+    <button type="button" onclick="addCourse()">Add course</button>
+    <button type="button" onclick="calculateCGPA()">Calculate CGPA</button>
+    <button type="button" class="remove-button" onclick="clearCourses()">Clear</button>
+
+    <div id="result"></div>
+    <div id="message"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNI GPA - GPA Calculator</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <div id="nav">
+        <h1>GPA CALCULATOR</h1>
+        <p>Student Academic Report</p>
+    </div>
+
+    <main class="main-container">
+
+        <h1>GPA Calculator</h1>
+
+        <p>Enter your subjects, credit hours and grades
+        to calculate your semester GPA.</p>
+
+        <div class="calculator">
+
+            <div class="table-heading">
+                <span>Subject</span>
+                <span>Credit Hours</span>
+                <span>Grade</span>
+                <span>Action</span>
+            </div>
+
+            <div id="subjects">
+
+                <div class="subject-row">
+
+                    <input type="text"
+                    class="subject-name"
+                    placeholder="Subject name">
+
+                    <input type="number"
+                    class="credit-hours"
+                    placeholder="Credits"
+                    min="1" max="6">
+
+                    <select class="grade">
+                        <option value="">Select Grade</option>
+                        <option value="4">A</option>
+                        <option value="3.67">A-</option>
+                        <option value="3.33">B+</option>
+                        <option value="3">B</option>
+                        <option value="2.67">B-</option>
+                        <option value="2.33">C+</option>
+                        <option value="2">C</option>
+                        <option value="1.67">C-</option>
+                        <option value="1">D</option>
+                        <option value="0">F</option>
+                    </select>
+
+                    <button class="delete-btn"
+                    onclick="removeSubject(this)">X</button>
+
+                </div>
+
+            </div>
+
+            <button class="add-btn" onclick="addSubject()">
+                + Add Subject
+            </button>
+
+            <button class="calculate-btn"
+            onclick="calculateGPA()">
+                Calculate GPA
+            </button>
+
+            <button class="reset-btn"
+            onclick="resetCalculator()">
+                Reset Calculator
+            </button>
+
+            <div class="result-card" id="result-card"
+            style="display:none;">
+
+                <h2>Your Semester GPA</h2>
+
+                <h1 id="gpa-result">0.00</h1>
+
+                <p id="total-hours"></p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="gpa.js"></script>
+
+</body>
+</html>

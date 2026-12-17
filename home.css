@@ -1,0 +1,166 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: whitesmoke;
+}
+#nav{
+    height: 10%;
+    width: 100%;
+    background-color: #172554;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 20px 4%;
+
+}
+
+.hero{
+    margin-top: 40px;
+    text-align: center;
+}
+.hero h2{
+    font-size: 32px;
+    color: #172554;
+}
+.hero p{
+    font-size: 16px;
+    color: gray;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+.box{
+    width: 400px;
+    padding: 30px 20px;
+    background-color:white;
+    border: 1px solid black;
+    border-radius: 40px;
+    cursor: pointer;
+}
+.box h2{
+    color: #172554;
+    text-align: center;
+    margin-bottom: 5px;
+}
+.box p{
+    color: gray;
+}
+.book-icon{
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 20px;
+}
+#gpa-button , #cgpa-button{
+    background-color: rgb(11, 101, 197);
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+}
+#gpa-button:hover,#cgpa-button :hover{
+    background-color: rgb(97, 115, 205);
+}
+.box button{
+    display: block;
+    margin: 25px auto 0;
+}
+footer{
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+    padding: 10px;
+    margin-top: 40px;
+}
+.main-container{
+    margin-top: 35px;
+    padding: 20px 40px;
+    color: rgb(15, 15, 71);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.main-container p{
+    color: gray;
+    margin-bottom: 35px;
+}
+.calculator{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+.table-heading{
+     display: grid;
+     grid-template-columns: 2fr 1fr 1fr 80px;
+     gap: 15px;
+     padding: 15px;
+     font-weight: bold;
+     color:#334155
+}
+.subject-row{
+    display: grid;
+     grid-template-columns: 2fr 1fr 1fr 80px;
+     gap: 15px;
+     margin-top: 10px;
+}
+input,select{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+input:focus, select:focus{
+    border-color: #2563eb;
+}
+ .delete-btn{
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+ }
+ .add-btn{
+    margin-top: 25px;
+    padding: 12px 18px;
+    background: #eff6ff;
+    color: #2563eb;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+ }
+ .calculate-btn{
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background: #0875d1;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+ }
+ .result{
+    padding: 25px;
+    margin-top: 25px;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-radius: 7px;
+    text-align: center;
+    color: #64748b;
+ }
+ .reset-btn{
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    background: #405bb3;
+    color: white;
+ }

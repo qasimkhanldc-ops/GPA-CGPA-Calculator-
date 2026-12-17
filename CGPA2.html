@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <title>Simple CGPA Calculator</title>
+  <link rel="stylesheet" href="CGPA.css">
+</head>
+<body>
+  <button class="theme-button" type="button" onclick="toggleDarkMode()">Toggle dark mode</button>
+  <main class="calculator">
+    
+    <h1>CGPA Calculator</h1>
+    <p>Enter the credits and grade points for each course. CGPA = total (credits × grade points) ÷ total credits.</p>
+
+    <div id="courses">
+      <div class="course">
+        <input type="number" class="credits" min="0.01" step="any" placeholder="Course credits">
+        <input type="number" class="grade" min="0" step="any" placeholder="Grade points">
+      </div>
+    </div>
+
+    <button type="button" onclick="addCourse()">Add course</button>
+    <button type="button" onclick="calculateCGPA()">Calculate CGPA</button>
+    <button type="button" class="remove-button" onclick="clearCourses()">Clear</button>
+
+    <div id="result"></div>
+    <div id="message"></div>
+
+  <section class="explanation card">
+  <h2>Target CGPA estimator</h2>
+  <input id="currentCGPA" type="number" min="0" step="any"placeholder="Current CGPA">
+  <input id="completedCredits" type="number" min="0" step="any"placeholder="Credits completed">
+  <input id="futureCredits" type="number" min="0.01" step="any"placeholder="Credits planned">
+  <input id="targetCGPA" type="number" min="0" step="any"placeholder="Target CGPA">
+  <button type="button" onclick="estimateTargetCGPA()">Estimate</button>
+  <p id="targetResult"></p>
+</section>
+
+<section class="explanation card">
+  <h2>Grade-point guide</h2>
+  <p>Below is an example of how grading might occur (may differ depending on your universities grading system):</p>
+  <table>
+    <tr>
+      <th>Letter grade</th>
+      <th>Grade points</th>
+    </tr>
+    <tr>
+      <td>A</td>
+      <td>4.0</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>3.0</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>2.0</td>
+    </tr>
+  </table>
+</section>
+
+    <section class="explanation">
+      <h2>How is my CGPA calculated ?</h2>
+      <p>CGPA is the credit-weighted average of grade points. It is dependant on your credit hours , with more credit hours contributing to a greater CGPA.</p>
+      <p><strong>Formula:</strong> Add each course's credits × grade points, then divide by the total credits.</p>
+      <p><strong>Example:</strong> If a 3-credit course has 4 grade points and a 2-credit course has 3 grade points, then CGPA = (3 × 4 + 2 × 3) ÷ (3 + 2) = 3.60.</p>
+      <p><strong>REMINDER: Some universities may accredit credit hours or course value differently to measure and calculate your CGPA!</strong></p>
+    </section>
+
+
+    <section class="explanation">
+      <h2>GPA vs. CGPA</h2>
+      <p><strong>GPA</strong> (Grade Point Average) usually measures your performance in one semester or term. It is calculated from the courses you took during that period.</p>
+      <p><strong>CGPA</strong> (Cumulative Grade Point Average) combines your results across multiple semesters or terms, weighted by course credits. It gives an overall view of your academic performance so far.</p>
+      <p>Universities may use different grading scales and calculation rules, so check your institution's guidelines.</p>
+    </section>
+
+    <dialog id = "welcomePopup" class="Popup">
+      <h2><strong>A Quick Note</strong></h2>
+      <p>This calculator is for an educational project and uses a general CGPA formula. Your university may calculate CGPA differently, so check its grading rules for official results.</p>
+      <button id="closeBtn">I understand</button>
+    </dialog>
+
+    <script>
+    const popup = document.getElementById('welcomePopup');
+    const closeBtn = document.getElementById('closeBtn');
+
+    window.addEventListener('DOMContentLoaded', () => {
+      popup.showModal();
+    });
+
+    closeBtn.addEventListener('click', () => {
+      popup.close();
+    });
+  </script>
+
+  </main>
+  <script src="CGPA.js"></script>
+</body>
+</html>
